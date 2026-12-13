@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cashier</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Cashier</h1>
+    <p>Enter a customer’s order code (C-…) or reward code (FD-…).</p>
+    <div class="row"><input id="code" placeholder="Code" aria-label="Code"><button id="go">Redeem</button></div>
+    <p class="res" id="res"></p>
+    <h2>Orders</h2>
+    <table><thead><tr><th>Code</th><th>Items</th><th>Total</th><th>Status</th></tr></thead><tbody id="orders"></tbody></table>
+  </div>
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/cashier.js"></script>
+</body>
+</html>
